@@ -1,0 +1,420 @@
+{
+ "months": {
+  "2024-12": {
+   "lines": 11278,
+   "receipts": 4807,
+   "ksh": 3476336,
+   "by_branch": {
+    "Online": 130922,
+    "Nakuru": 523988,
+    "Nairobi": 1127203,
+    "Mombasa": 734408,
+    "Eldoret": 409920,
+    "Kisumu": 549895
+   }
+  },
+  "2025-01": {
+   "lines": 8183,
+   "receipts": 3432,
+   "ksh": 2417821,
+   "by_branch": {
+    "Mombasa": 539490,
+    "Kisumu": 385337,
+    "Nairobi": 762453,
+    "Nakuru": 397267,
+    "Eldoret": 243621,
+    "Online": 89653
+   }
+  },
+  "2025-02": {
+   "lines": 7701,
+   "receipts": 3271,
+   "ksh": 2260536,
+   "by_branch": {
+    "Kisumu": 370050,
+    "Mombasa": 443245,
+    "Online": 89749,
+    "Nairobi": 713049,
+    "Eldoret": 255557,
+    "Nakuru": 388886
+   }
+  },
+  "2025-03": {
+   "lines": 9134,
+   "receipts": 3888,
+   "ksh": 2656441,
+   "by_branch": {
+    "Nairobi": 840720,
+    "Nakuru": 381657,
+    "Kisumu": 429757,
+    "Eldoret": 288127,
+    "Mombasa": 622160,
+    "Online": 94020
+   }
+  },
+  "2025-04": {
+   "lines": 8857,
+   "receipts": 3767,
+   "ksh": 2727931,
+   "by_branch": {
+    "Nairobi": 814744,
+    "Mombasa": 609912,
+    "Kisumu": 476975,
+    "Nakuru": 426638,
+    "Eldoret": 308802,
+    "Online": 90860
+   }
+  },
+  "2025-05": {
+   "lines": 8760,
+   "receipts": 3725,
+   "ksh": 2572650,
+   "by_branch": {
+    "Kisumu": 421963,
+    "Nairobi": 811446,
+    "Mombasa": 550193,
+    "Eldoret": 295043,
+    "Nakuru": 411138,
+    "Online": 82867
+   }
+  },
+  "2025-06": {
+   "lines": 8467,
+   "receipts": 3633,
+   "ksh": 2485704,
+   "by_branch": {
+    "Nairobi": 856370,
+    "Kisumu": 378180,
+    "Nakuru": 371767,
+    "Mombasa": 554441,
+    "Eldoret": 240262,
+    "Online": 84684
+   }
+  },
+  "2025-07": {
+   "lines": 9000,
+   "receipts": 3888,
+   "ksh": 2641955,
+   "by_branch": {
+    "Mombasa": 545570,
+    "Nakuru": 401538,
+    "Nairobi": 874936,
+    "Online": 115971,
+    "Kisumu": 409845,
+    "Eldoret": 294095
+   }
+  },
+  "2025-08": {
+   "lines": 9377,
+   "receipts": 3944,
+   "ksh": 2787744,
+   "by_branch": {
+    "Eldoret": 323439,
+    "Online": 123564,
+    "Mombasa": 568296,
+    "Nakuru": 387526,
+    "Nairobi": 929511,
+    "Kisumu": 455408
+   }
+  },
+  "2025-09": {
+   "lines": 8649,
+   "receipts": 3669,
+   "ksh": 2588102,
+   "by_branch": {
+    "Nairobi": 860930,
+    "Kisumu": 403060,
+    "Nakuru": 387890,
+    "Mombasa": 533588,
+    "Eldoret": 308018,
+    "Online": 94616
+   }
+  },
+  "2025-10": {
+   "lines": 9678,
+   "receipts": 4105,
+   "ksh": 2908997,
+   "by_branch": {
+    "Online": 108336,
+    "Kisumu": 520534,
+    "Eldoret": 344560,
+    "Mombasa": 583206,
+    "Nairobi": 950722,
+    "Nakuru": 401639
+   }
+  },
+  "2025-11": {
+   "lines": 9262,
+   "receipts": 3929,
+   "ksh": 2735307,
+   "by_branch": {
+    "Nakuru": 388058,
+    "Kisumu": 479415,
+    "Mombasa": 541695,
+    "Nairobi": 900871,
+    "Eldoret": 299188,
+    "Online": 126080
+   }
+  },
+  "2025-12": {
+   "lines": 12071,
+   "receipts": 5130,
+   "ksh": 3670021,
+   "by_branch": {
+    "Mombasa": 792739,
+    "Kisumu": 565707,
+    "Nakuru": 588645,
+    "Nairobi": 1157902,
+    "Online": 151493,
+    "Eldoret": 413535
+   }
+  },
+  "2026-01": {
+   "lines": 8737,
+   "receipts": 3745,
+   "ksh": 2560492,
+   "by_branch": {
+    "Mombasa": 560897,
+    "Nakuru": 381679,
+    "Kisumu": 397152,
+    "Nairobi": 820733,
+    "Online": 129715,
+    "Eldoret": 270316
+   }
+  },
+  "2026-02": {
+   "lines": 8237,
+   "receipts": 3513,
+   "ksh": 2436316,
+   "by_branch": {
+    "Kisumu": 414764,
+    "Eldoret": 271679,
+    "Nairobi": 786033,
+    "Nakuru": 325659,
+    "Online": 104079,
+    "Mombasa": 534102
+   }
+  },
+  "2026-03": {
+   "lines": 9637,
+   "receipts": 4097,
+   "ksh": 2863005,
+   "by_branch": {
+    "Eldoret": 309375,
+    "Nakuru": 377497,
+    "Nairobi": 958336,
+    "Kisumu": 505603,
+    "Mombasa": 575800,
+    "Online": 136394
+   }
+  },
+  "2026-04": {
+   "lines": 9605,
+   "receipts": 4067,
+   "ksh": 2904726,
+   "by_branch": {
+    "Mombasa": 610222,
+    "Nakuru": 444401,
+    "Nairobi": 903001,
+    "Online": 143642,
+    "Kisumu": 503523,
+    "Eldoret": 299937
+   }
+  },
+  "2026-05": {
+   "lines": 9505,
+   "receipts": 4049,
+   "ksh": 2875741,
+   "by_branch": {
+    "Nairobi": 930207,
+    "Mombasa": 598180,
+    "Kisumu": 477145,
+    "Nakuru": 386069,
+    "Online": 160239,
+    "Eldoret": 323901
+   }
+  },
+  "2026-06": {
+   "lines": 9149,
+   "receipts": 3870,
+   "ksh": 2651183,
+   "by_branch": {
+    "Nairobi": 898334,
+    "Nakuru": 356005,
+    "Kisumu": 426117,
+    "Eldoret": 328405,
+    "Mombasa": 529467,
+    "Online": 112855
+   }
+  },
+  "2026-07": {
+   "lines": 9637,
+   "receipts": 4104,
+   "ksh": 2912438,
+   "by_branch": {
+    "Mombasa": 610271,
+    "Kisumu": 504187,
+    "Nairobi": 931925,
+    "Nakuru": 373636,
+    "Eldoret": 337189,
+    "Online": 155230
+   }
+  },
+  "2026-08": {
+   "lines": 10501,
+   "receipts": 4431,
+   "ksh": 3182892,
+   "by_branch": {
+    "Nairobi": 1042371,
+    "Kisumu": 574988,
+    "Eldoret": 357984,
+    "Mombasa": 627595,
+    "Nakuru": 406264,
+    "Online": 173690
+   }
+  },
+  "2026-09": {
+   "lines": 9090,
+   "receipts": 3824,
+   "ksh": 2749538,
+   "by_branch": {
+    "Nairobi": 883767,
+    "Eldoret": 329048,
+    "Mombasa": 564711,
+    "Kisumu": 481858,
+    "Online": 151133,
+    "Nakuru": 339021
+   }
+  },
+  "2026-10": {
+   "lines": 10600,
+   "receipts": 4531,
+   "ksh": 3133947,
+   "by_branch": {
+    "Nakuru": 395104,
+    "Eldoret": 303110,
+    "Nairobi": 1066731,
+    "Kisumu": 529007,
+    "Mombasa": 699388,
+    "Online": 140607
+   }
+  },
+  "2026-11": {
+   "lines": 9486,
+   "receipts": 4011,
+   "ksh": 2870421,
+   "by_branch": {
+    "Kisumu": 534536,
+    "Nairobi": 924411,
+    "Online": 176504,
+    "Mombasa": 556042,
+    "Eldoret": 316198,
+    "Nakuru": 362730
+   }
+  },
+  "2026-12": {
+   "lines": 5403,
+   "receipts": 2301,
+   "ksh": 1653163,
+   "by_branch": {
+    "Mombasa": 334254,
+    "Nairobi": 559154,
+    "Kisumu": 294212,
+    "Nakuru": 196339,
+    "Online": 94212,
+    "Eldoret": 174992
+   }
+  }
+ },
+ "problems": {
+  "4 slash amounts, KSh": 10137,
+  "4 first row": 5255
+ },
+ "targets": {
+  "Nairobi": [
+   800000,
+   750000,
+   880000,
+   860000,
+   850000,
+   900000,
+   920000,
+   980000,
+   900000,
+   1000000,
+   950000,
+   1220000
+  ],
+  "Mombasa": [
+   570000,
+   470000,
+   660000,
+   650000,
+   580000,
+   590000,
+   580000,
+   600000,
+   570000,
+   620000,
+   570000,
+   840000
+  ],
+  "Kisumu": [
+   420000,
+   400000,
+   470000,
+   520000,
+   460000,
+   410000,
+   450000,
+   500000,
+   440000,
+   570000,
+   520000,
+   620000
+  ],
+  "Nakuru": [
+   410000,
+   400000,
+   400000,
+   440000,
+   430000,
+   390000,
+   420000,
+   400000,
+   400000,
+   420000,
+   400000,
+   610000
+  ],
+  "Eldoret": [
+   260000,
+   270000,
+   300000,
+   320000,
+   310000,
+   250000,
+   310000,
+   340000,
+   320000,
+   360000,
+   310000,
+   430000
+  ],
+  "Online": [
+   120000,
+   120000,
+   120000,
+   120000,
+   110000,
+   110000,
+   150000,
+   160000,
+   120000,
+   140000,
+   160000,
+   200000
+  ]
+ },
+ "stock_min": 0
+}
