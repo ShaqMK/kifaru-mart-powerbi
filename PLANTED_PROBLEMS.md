@@ -11,7 +11,7 @@ Every effect was measured from the files with `scripts/check.py`. Where Power BI
 | 5 | A note on top, merged cells, months across the top, a total row | `targets_2026.xlsx` | Leave the total row in and every target doubles | 4 |
 | 6 | An extra column, `till_no`, in the middle | March 2026 | When the first file is the sample, Power BI keeps 11 columns, so March's last column falls off: 9,637 lines with no payment type (seen in Power BI) | 2 |
 | 7 | One file downloaded twice | `sales_2026-05 (1).csv` | May counts double: 9,505 lines, KSh 2,875,741 too much | 2, 13 |
-| 8 | One product listed twice, with an old supplier and cost | P016, eggs: cost 415, and an old 398 | Not measured yet: the relationship | 6 |
+| 8 | One product listed twice, with an old supplier and cost | P016, eggs: cost 415, and an old 398 | A merge gives 234,760 rows instead of 230,004, and counts KSh 3,746,882 of eggs twice (rows seen in Power BI) | 4, 6 |
 | 9 | A new product nobody added to the list | P040, peanut butter, from 2 November 2026 | 139 lines, KSh 70,309 with no product details | 6 |
 | 10 | Refunds as negative quantities | 112 lines over the two years, 5 in November | KSh -31,816 in all. Each also counts as a visit | 7 |
 | 11 | December stops on the 13th | `sales_2026-12.csv` | KSh 1,653,163, against 3,670,021 for all of last December | 9 |
