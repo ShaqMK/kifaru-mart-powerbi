@@ -1,6 +1,6 @@
 # Measurements
 
-Worked out from the files by `scripts/check.py` (DuckDB). The script cleans the messy files its own way, and matches the generator's true numbers for every month, branch and target. **Confirmed in Power BI Desktop 2.161.851.0 on 2026-12-30:** November's total, lines and receipts, every branch before and after cleaning, and the dates read the American way. The rest still comes from the script alone.
+Worked out from the files by `scripts/check.py` (DuckDB). The script cleans the messy files its own way, and matches the generator's true numbers for every month, branch and target. **Confirmed in Power BI Desktop 2.161.851.0 on 2026-12-30:** November's total, lines and receipts, every branch before and after cleaning, and the dates read the American way. **On 2026-12-31:** the folder's 239,509 rows, 230,004 without May's second copy, the lines in every file, the payment types, and 136,745 refused dates. The rest still comes from the script alone.
 
 ```
 

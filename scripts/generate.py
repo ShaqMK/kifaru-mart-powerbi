@@ -5,6 +5,7 @@ Sales run from 1 December 2024 to Sunday 13 December 2026. Problems are planted 
 """
 import csv, datetime as dt, json, pathlib
 import numpy as np
+import xlsxwriter
 from openpyxl import Workbook
 from openpyxl.styles import Font, Alignment
 ROOT = pathlib.Path(__file__).resolve().parents[1]; DATA = ROOT / "data"; SALES = DATA / "sales"
@@ -124,9 +125,11 @@ def main():
     wb = Workbook(); ws = wb.active; ws.title = "Products"; ws.append(["product_code", "product", "category", "supplier", "cost", "selling_price"])
     for p in P: ws.append([p[0], p[1], p[2], p[3], int(p[4]), int(p[5])])
     ws.append(["P016", "Eggs, tray of 30", "Dairy and eggs", "Kuku Farm", 398, 465]); [setattr(c, "font", Font(bold=True)) for c in ws[1]]; ws.column_dimensions["B"].width = 28; wb.save(DATA / "products.xlsx")
-    wb = Workbook(); ws = wb.active; ws.title = "Branches"; ws.append(["branch_code", "branch_name", "town", "opened_on", "manager"])
-    for b in BR: ws.append([b[0], b[1], b[2], dt.date.fromisoformat(b[3]), b[4]])
-    [setattr(c, "font", Font(bold=True)) for c in ws[1]]; ws.column_dimensions["B"].width = 24; wb.save(DATA / "branches.xlsx")
+    # Branches is written with xlsxwriter: openpyxl leaves out a date flag (applyNumberFormat), and then Power BI shows 1 March 2014 as 41699 (seen on 2026-12-31)
+    wb = xlsxwriter.Workbook(DATA / "branches.xlsx", {"default_date_format": "yyyy-mm-dd"}); wb.set_properties({"created": dt.datetime(2026, 12, 14)}); ws = wb.add_worksheet("Branches"); bold = wb.add_format({"bold": True})
+    ws.write_row(0, 0, ["branch_code", "branch_name", "town", "opened_on", "manager"], bold); ws.set_column(1, 1, 24); ws.set_column(3, 3, 12)
+    for i, b in enumerate(BR, 1): ws.write_row(i, 0, [b[0], b[1], b[2]]); ws.write_datetime(i, 3, dt.datetime.fromisoformat(b[3])); ws.write(i, 4, b[4])
+    wb.close()
     # ---- targets for 2026: PLANTED 5: a note, a merged heading, months across the top, a total row
     up = {"Nairobi": 1.05, "Mombasa": 1.06, "Kisumu": 1.09, "Nakuru": 1.04, "Eldoret": 1.05, "Online": 1.30}
     wb = Workbook(); ws = wb.active; ws.title = "Targets 2026"; ws["A1"] = "Kifaru Mart sales targets, KSh. Agreed in December 2025. Please don't change without asking Wairimu."; ws.merge_cells("A1:N1")
